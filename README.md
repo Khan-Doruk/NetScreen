@@ -16,7 +16,6 @@ and run it. It installs for your user only, with no admin rights needed, and add
   not allow that. If it is missing, setup offers to download it from npcap.com and opens
   Npcap's own installer.
 - Turn on Mobile Hotspot in Windows settings and connect the phones to it.
-- NetScreen opens a console window and the dashboard in your browser. To quit, close the
-  console window.
+- NetScreen opens in its own window. Close the window to quit.
 
 To uninstall, use Settings > Apps. This removes NetScreen and leaves Npcap installed.
